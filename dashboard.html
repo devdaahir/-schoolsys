@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Horyaal System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>Horyaal System</h2>
+                <p>Admin Panel</p>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item active">
+                    📊 Dashboard
+                </a>
+                <a href="students.html" class="nav-item">
+                    👨‍🎓 Students
+                </a>
+                <a href="teachers.html" class="nav-item">
+                    👨‍🏫 Teachers
+                </a>
+                <a href="classes.html" class="nav-item">
+                    🏫 Classes
+                </a>
+                <a href="attendance.html" class="nav-item">
+                    📅 Attendance
+                </a>
+                <a href="marks.html" class="nav-item">
+                    📝 Marks/Results
+                </a>
+                <a href="#" class="nav-item" id="logoutBtn">
+                    🔓 Logout
+                </a>
+            </nav>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="header">
+                <h1>Dashboard</h1>
+                <div class="user-info">
+                    <span>Welcome, <strong id="adminName">Admin</strong></span>
+                </div>
+            </div>
+            
+            <!-- Stats Cards -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Total Students</h3>
+                    <div class="number" id="totalStudents">0</div>
+                </div>
+                
+                <div class="stat-card">
+                    <h3>Total Teachers</h3>
+                    <div class="number" id="totalTeachers">0</div>
+                </div>
+                
+                <div class="stat-card">
+                    <h3>Total Classes</h3>
+                    <div class="number" id="totalClasses">0</div>
+                </div>
+                
+                <div class="stat-card">
+                    <h3>Attendance Rate</h3>
+                    <div class="number" id="attendanceRate">0%</div>
+                </div>
+            </div>
+            
+            <!-- Recent Activity -->
+            <div class="card">
+                <div class="card-header">
+                    <h3>Recent Activity</h3>
+                </div>
+                <div class="card-body">
+                    <p>Welcome to Horyaal School Management System. Use the sidebar to navigate.</p>
+                    <p><strong>Quick Actions:</strong></p>
+                    <ul>
+                        <li>Add new students from Students page</li>
+                        <li>Manage teachers from Teachers page</li>
+                        <li>Create classes and assign students</li>
+                        <li>Mark daily attendance</li>
+                        <li>Enter exam marks and generate reports</li>
+                    </ul>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="js/app.js"></script>
+    <script>
+        // Display admin name
+        document.addEventListener('DOMContentLoaded', function() {
+            const user = JSON.parse(localStorage.getItem('currentUser') || '{}');
+            if (user.full_name) {
+                document.getElementById('adminName').textContent = user.full_name;
+            }
+        });
+    </script>
+</body>
+</html>

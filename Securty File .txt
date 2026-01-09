@@ -1,0 +1,192 @@
+horyaal-system/
+│
+├── 📁 database/
+│   ├── 📄 horyaal_system.sql           # Complete MySQL database schema
+│   ├── 📄 seed_data.sql                # Sample data for testing
+│   └── 📄 backup_script.sh             # Database backup script
+│
+├── 📁 backend/
+│   ├── 📄 server.js                    # Main Express server file
+│   ├── 📄 package.json                 # Backend dependencies
+│   ├── 📄 package-lock.json            # Dependency lock file
+│   ├── 📄 .env                         # Environment variables
+│   ├── 📄 .env.example                 # Environment variables template
+│   ├── 📄 .gitignore                   # Git ignore for backend
+│   └── 📄 README.md                    # Backend documentation
+│   │
+│   ├── 📁 config/
+│   │   ├── 📄 db.js                    # Database connection pool
+│   │   ├── 📄 jwtConfig.js             # JWT configuration
+│   │   └── 📄 corsConfig.js            # CORS configuration
+│   │
+│   ├── 📁 middleware/
+│   │   ├── 📄 auth.js                  # JWT authentication middleware
+│   │   ├── 📄 validation.js            # Input validation middleware
+│   │   ├── 📄 errorHandler.js          # Error handling middleware
+│   │   └── 📄 logger.js                # Request logging middleware
+│   │
+│   ├── 📁 controllers/
+│   │   ├── 📄 authController.js        # Authentication logic
+│   │   ├── 📄 adminController.js       # Admin management
+│   │   ├── 📄 studentController.js     # Student CRUD operations
+│   │   ├── 📄 teacherController.js     # Teacher CRUD operations
+│   │   ├── 📄 classController.js       # Class management
+│   │   ├── 📄 subjectController.js     # Subject management
+│   │   ├── 📄 attendanceController.js  # Attendance management
+│   │   ├── 📄 markController.js        # Marks/Results management
+│   │   ├── 📄 dashboardController.js   # Dashboard statistics
+│   │   └── 📄 reportController.js      # Report generation
+│   │
+│   ├── 📁 routes/
+│   │   ├── 📄 index.js                 # Main router
+│   │   ├── 📄 auth.js                  # Authentication routes
+│   │   ├── 📄 admin.js                 # Admin routes
+│   │   ├── 📄 students.js              # Student routes
+│   │   ├── 📄 teachers.js              # Teacher routes
+│   │   ├── 📄 classes.js               # Class routes
+│   │   ├── 📄 subjects.js              # Subject routes
+│   │   ├── 📄 attendance.js            # Attendance routes
+│   │   ├── 📄 marks.js                 # Marks routes
+│   │   ├── 📄 dashboard.js             # Dashboard routes
+│   │   └── 📄 reports.js               # Report routes
+│   │
+│   ├── 📁 models/
+│   │   ├── 📄 Admin.js                 # Admin model
+│   │   ├── 📄 Student.js               # Student model
+│   │   ├── 📄 Teacher.js               # Teacher model
+│   │   ├── 📄 Class.js                 # Class model
+│   │   ├── 📄 Subject.js               # Subject model
+│   │   ├── 📄 Attendance.js            # Attendance model
+│   │   ├── 📄 Mark.js                  # Mark model
+│   │   └── 📄 TeacherClass.js          # Teacher-Class assignment model
+│   │
+│   ├── 📁 utils/
+│   │   ├── 📄 passwordUtils.js         # Password hashing/verification
+│   │   ├── 📄 tokenUtils.js            # JWT token utilities
+│   │   ├── 📄 validationUtils.js       # Validation utilities
+│   │   ├── 📄 dateUtils.js             # Date formatting utilities
+│   │   ├── 📄 gradeCalculator.js       # Grade calculation utilities
+│   │   ├── 📄 exportUtils.js           # Data export utilities
+│   │   └── 📄 logger.js                # Application logging
+│   │
+│   ├── 📁 public/
+│   │   ├── 📁 uploads/                 # File uploads directory
+│   │   │   ├── 📁 student-photos/      # Student photos
+│   │   │   ├── 📁 teacher-photos/      # Teacher photos
+│   │   │   └── 📁 documents/           # Other documents
+│   │   └── 📄 favicon.ico              # Favicon
+│   │
+│   └── 📁 tests/
+│       ├── 📄 auth.test.js             # Authentication tests
+│       ├── 📄 students.test.js         # Student API tests
+│       ├── 📄 teachers.test.js         # Teacher API tests
+│       ├── 📄 attendance.test.js       # Attendance API tests
+│       ├── 📄 marks.test.js            # Marks API tests
+│       └── 📄 setup.test.js            # Test setup
+│
+├── 📁 frontend/
+│   ├── 📄 index.html                   # Login page (entry point)
+│   ├── 📄 dashboard.html               # Dashboard page
+│   ├── 📄 students.html                # Students management page
+│   ├── 📄 teachers.html                # Teachers management page
+│   ├── 📄 classes.html                 # Classes management page
+│   ├── 📄 attendance.html              # Attendance management page
+│   ├── 📄 marks.html                   # Marks/Results page
+│   ├── 📄 reports.html                 # Reports page
+│   ├── 📄 settings.html                # System settings page
+│   ├── 📄 profile.html                 # Admin profile page
+│   ├── 📄 .gitignore                   # Git ignore for frontend
+│   └── 📄 README.md                    # Frontend documentation
+│   │
+│   ├── 📁 css/
+│   │   ├── 📄 style.css                # Main stylesheet
+│   │   ├── 📄 login.css                # Login page styles
+│   │   ├── 📄 dashboard.css            # Dashboard styles
+│   │   ├── 📄 tables.css               # Table styles
+│   │   ├── 📄 forms.css                # Form styles
+│   │   ├── 📄 modals.css               # Modal styles
+│   │   ├── 📄 responsive.css           # Responsive styles
+│   │   └── 📄 utilities.css            # Utility classes
+│   │
+│   ├── 📁 js/
+│   │   ├── 📄 app.js                   # Main application JS
+│   │   ├── 📄 auth.js                  # Authentication functions
+│   │   ├── 📄 api.js                   # API communication functions
+│   │   ├── 📄 utils.js                 # Utility functions
+│   │   ├── 📄 dashboard.js             # Dashboard functionality
+│   │   ├── 📄 students.js              # Students management
+│   │   ├── 📄 teachers.js              # Teachers management
+│   │   ├── 📄 classes.js               # Classes management
+│   │   ├── 📄 attendance.js            # Attendance management
+│   │   ├── 📄 marks.js                 # Marks management
+│   │   ├── 📄 reports.js               # Reports generation
+│   │   ├── 📄 modals.js                # Modal management
+│   │   ├── 📄 forms.js                 # Form handling
+│   │   ├── 📄 validation.js            # Form validation
+│   │   └── 📄 charts.js                // Charts and graphs
+│   │
+│   ├── 📁 assets/
+│   │   ├── 📁 icons/                   # Icon files
+│   │   │   ├── 📄 favicon.ico          # Favicon
+│   │   │   ├── 📄 logo.png             # Main logo
+│   │   │   ├── 📄 logo.svg             # SVG logo
+│   │   │   └── 📄 apple-touch-icon.png # Apple touch icon
+│   │   │
+│   │   ├── 📁 fonts/                   # Custom fonts
+│   │   │   ├── 📄 roboto.woff2         # Roboto font
+│   │   │   └── 📄 roboto.woff          # Roboto font fallback
+│   │   │
+│   │   └── 📁 images/                  # Image assets
+│   │       ├── 📄 background.jpg       # Background image
+│   │       ├── 📄 default-avatar.png   # Default avatar
+│   │       └── 📄 placeholder.png      # Placeholder image
+│   │
+│   └── 📁 libs/                        # External libraries
+│       ├── 📁 bootstrap/               # Bootstrap CSS/JS
+│       ├── 📁 fontawesome/             # Font Awesome icons
+│       ├── 📁 chartjs/                 # Chart.js library
+│       └── 📁 jquery/                  # jQuery (if needed)
+│
+├── 📁 scripts/
+│   ├── 📄 setup-database.sh            # Database setup script
+│   ├── 📄 start-backend.sh             # Backend startup script
+│   ├── 📄 start-frontend.sh            # Frontend startup script
+│   ├── 📄 backup-database.sh           # Database backup script
+│   ├── 📄 restore-database.sh          # Database restore script
+│   └── 📄 reset-system.sh              # System reset script
+│
+├── 📁 docs/
+│   ├── 📄 API_DOCUMENTATION.md         # Complete API documentation
+│   ├── 📄 DATABASE_SCHEMA.md           # Database schema explanation
+│   ├── 📄 SETUP_GUIDE.md               # Setup instructions
+│   ├── 📄 USER_MANUAL.md               # User manual for admin
+│   ├── 📄 DEVELOPER_GUIDE.md           # Developer guide
+│   ├── 📄 SECURITY.md                  # Security guidelines
+│   └── 📄 DEPLOYMENT.md                # Deployment instructions
+│
+├── 📁 logs/
+│   ├── 📄 access.log                   # Access logs
+│   ├── 📄 error.log                    # Error logs
+│   ├── 📄 database.log                 # Database operation logs
+│   └── 📄 audit.log                    # Security audit logs
+│
+├── 📁 .github/
+│   └── 📁 workflows/
+│       ├── 📄 nodejs.yml               # CI/CD for Node.js
+│       ├── 📄 database-tests.yml       # Database test workflow
+│       └── 📄 security-scan.yml        # Security scanning workflow
+│
+├── 📄 .gitignore                       # Global git ignore file
+├── 📄 LICENSE                          # Project license (MIT)
+├── 📄 README.md                        # Main project README
+├── 📄 package.json                     # Root package.json (if using monorepo)
+├── 📄 docker-compose.yml               # Docker compose configuration
+├── 📄 Dockerfile                       # Dockerfile for backend
+├── 📄 Dockerfile.frontend              # Dockerfile for frontend
+├── 📄 docker-compose.prod.yml          # Production docker compose
+├── 📄 .env.example                     # Global environment example
+├── 📄 .eslintrc.js                     # ESLint configuration
+├── 📄 .prettierrc                      # Prettier configuration
+├── 📄 jest.config.js                   # Jest test configuration
+├── 📄 tsconfig.json                    # TypeScript config (if using TS)
+└── 📄 PROJECT_STRUCTURE.md             # This file
